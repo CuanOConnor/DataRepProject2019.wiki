@@ -1,6 +1,6 @@
 # Welcome to the DataRepProject2019 wiki!
-# **NOTE:** It may be necessary to do an npm install datepicker as well to allow that minor functionality
-# **NOTE 2:** After initial "npm start", then "node server", It may be necessary to refresh the page to get the json data to 
+## **NOTE:** It may be necessary to do an npm install datepicker as well to allow that minor functionality
+## **NOTE 2:** After initial "npm start", then "node server", It may be necessary to refresh the page to get the json data to 
    appear at first. after that it should function as normal
 **If for some reason there are no exercises it may be necessary to create a User and then create an exercise**
 * Upon entering the app you will be greeted with some pre-written examples from the mongodb server
